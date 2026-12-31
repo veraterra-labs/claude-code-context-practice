@@ -7,4 +7,4 @@
 - `src/main/java/clearing/LimitCheck.java`：確定の前のチェック
 - `src/main/java/clearing/ErrorCodes.java`：エラーコード
 
-Copyright (c) 2026 Tsuyoshi Hemmi. All Rights Reserved.
+Copyright (c) 2026 Tsuyoshi Hemmi

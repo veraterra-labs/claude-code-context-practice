@@ -7,4 +7,4 @@
 - `src/main/java/auth/AuthorizationService.java`：承認
 - `src/main/java/auth/CancelService.java`：承認の取消
 
-Copyright (c) 2026 Tsuyoshi Hemmi. All Rights Reserved.
+Copyright (c) 2026 Tsuyoshi Hemmi
