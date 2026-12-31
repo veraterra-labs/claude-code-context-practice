@@ -1,0 +1,6 @@
+# clearing-batch の設定（架空）
+clearing:
+  # 売上確定の開始時刻
+  start: "01:00"
+  # 1 回に読む件数
+  chunk: 500
