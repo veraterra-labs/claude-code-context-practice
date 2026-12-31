@@ -75,4 +75,9 @@ Claude Code に読ませる情報を増やすと、答えがどう変わるか�
 - ソースは作り物で、ビルドや実行はできません。
 - ここの置き方（`repos/`、`md/`、`projects/`）は、チームの AI 基盤（ane）と同じ形です。`personal/notes/` は、個人の記録庫（M365Archive）の変換後と同じ形です。
 
-Copyright (c) 2026 Tsuyoshi Hemmi. All Rights Reserved.（下書き）
+## ライセンス
+
+Copyright (c) 2026 Tsuyoshi Hemmi
+
+このデータは、クリエイティブ・コモンズ 表示 - 非営利 - 継承 4.0 国際（CC BY-NC-SA 4.0）で提供します。読む、試す、直して配ることは自由です。営利の目的では使えません。直したものを配るときは、同じライセンスにしてください。
+https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ja
